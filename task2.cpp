@@ -2,7 +2,7 @@
 using namespace std;
 
 int main(){
-       int arr[] = {92, 82, 21, 16, 18, 95};
+       int arr[] = {92, 82, 20, 16, 18, 95};
        int n=6;
        int comparisons = 0;
        int exchanges = 0;
